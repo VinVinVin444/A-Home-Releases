@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "group": "ink",
   "label": "水墨",
-  "count": 3,
-  "totalBytes": 9728820,
+  "count": 4,
+  "totalBytes": 13049110,
   "assets": [
     {
       "id": "ink-001",
@@ -28,6 +28,14 @@
       "thumbnail": "thumbs/003.jpg",
       "bytes": 3080096,
       "sha256": "5F8B28647DC79016F84EB0D39CFCE6470AFEAA36EA5C4F5EAD6C186B496A9D6F"
+    },
+    {
+      "id": "ink-004",
+      "name": "烟岚松径与临江书阁",
+      "file": "004.png",
+      "thumbnail": "thumbs/004.jpg",
+      "bytes": 3320290,
+      "sha256": "152DD0028F70F915D3E476FDED1983A37EAC6382C9C17BB8579FBC615F6152B7"
     }
   ]
 }

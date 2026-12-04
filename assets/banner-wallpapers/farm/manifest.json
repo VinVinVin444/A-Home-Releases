@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "group": "farm",
   "label": "农场",
-  "count": 3,
-  "totalBytes": 9350640,
+  "count": 4,
+  "totalBytes": 12372154,
   "assets": [
     {
       "id": "farm-001",
@@ -28,6 +28,14 @@
       "thumbnail": "thumbs/003.jpg",
       "bytes": 3104103,
       "sha256": "D802085F809543AC0F5AEFC7FF5303B39AD0AF13F933BF83950B9DFFD80611A5"
+    },
+    {
+      "id": "farm-004",
+      "name": "🍓 莓园晴日",
+      "file": "004.png",
+      "thumbnail": "thumbs/004.jpg",
+      "bytes": 3021514,
+      "sha256": "6EB2CFDBB74BF1793D89C3FA638BF87DD841F816CE242948D0C69FF42B84AF3F"
     }
   ]
 }

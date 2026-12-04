@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "group": "jk",
   "label": "JK",
-  "count": 3,
-  "totalBytes": 7369263,
+  "count": 4,
+  "totalBytes": 10355021,
   "assets": [
     {
       "id": "jk-001",
@@ -28,6 +28,14 @@
       "thumbnail": "thumbs/003.jpg",
       "bytes": 2327674,
       "sha256": "26D104083925C457AF0994E73131A69FBA98B0CE92C1EEEE67AFD5ADF9A83451"
+    },
+    {
+      "id": "jk-004",
+      "name": "樱花校园长椅上的金发少女",
+      "file": "004.png",
+      "thumbnail": "thumbs/004.jpg",
+      "bytes": 2985758,
+      "sha256": "8E0D58928E62BD1220F644066B8400BB541F68AE438D95763C952CCA53029CE1"
     }
   ]
 }

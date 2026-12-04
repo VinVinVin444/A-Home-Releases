@@ -308,6 +308,17 @@
     "sha256": "5F8B28647DC79016F84EB0D39CFCE6470AFEAA36EA5C4F5EAD6C186B496A9D6F"
   },
   {
+    "file": "004.png",
+    "thumbnail": "thumbs/004.jpg",
+    "icon": "🖋️",
+    "name": "烟岚松径与临江书阁",
+    "group": "ink",
+    "bytes": 3320290,
+    "label": "水墨",
+    "id": "ink-004",
+    "sha256": "152DD0028F70F915D3E476FDED1983A37EAC6382C9C17BB8579FBC615F6152B7"
+  },
+  {
     "file": "001.png",
     "thumbnail": "thumbs/001.jpg",
     "icon": "🌾",
@@ -341,6 +352,17 @@
     "sha256": "D802085F809543AC0F5AEFC7FF5303B39AD0AF13F933BF83950B9DFFD80611A5"
   },
   {
+    "file": "004.png",
+    "thumbnail": "thumbs/004.jpg",
+    "icon": "🌾",
+    "name": "🍓 莓园晴日",
+    "group": "farm",
+    "bytes": 3021514,
+    "label": "农场",
+    "id": "farm-004",
+    "sha256": "6EB2CFDBB74BF1793D89C3FA638BF87DD841F816CE242948D0C69FF42B84AF3F"
+  },
+  {
     "file": "001.png",
     "thumbnail": "thumbs/001.jpg",
     "icon": "🎀",
@@ -372,5 +394,16 @@
     "label": "JK",
     "id": "jk-003",
     "sha256": "26D104083925C457AF0994E73131A69FBA98B0CE92C1EEEE67AFD5ADF9A83451"
+  },
+  {
+    "file": "004.png",
+    "thumbnail": "thumbs/004.jpg",
+    "icon": "🎀",
+    "name": "樱花校园长椅上的金发少女",
+    "group": "jk",
+    "bytes": 2985758,
+    "label": "JK",
+    "id": "jk-004",
+    "sha256": "8E0D58928E62BD1220F644066B8400BB541F68AE438D95763C952CCA53029CE1"
   }
 ]
